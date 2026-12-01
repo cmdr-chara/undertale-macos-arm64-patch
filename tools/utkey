@@ -1,0 +1,5 @@
+#!/bin/bash
+# usage: utkey <keycodes-csv> <hold_seconds>  e.g. utkey 124 0.5 ; utkey 6 0.12
+echo -n "$1" > /tmp/utinput
+sleep "${2:-0.12}"
+rm -f /tmp/utinput
